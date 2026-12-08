@@ -1,10 +1,10 @@
 <a href="https://bgonzalezc.github.io/"><img src="assets/banner.svg" alt="Benjamín González — Ingeniería Civil Informática" width="100%"></a>
 
-### Hola, soy Benjamín 👋
+### Hola, soy Benjamín 
 
 Estudiante de **tercer año de Ingeniería Civil Informática** en la Universidad San Sebastián (Santiago, Chile). Me interesa el desarrollo de software, el análisis de datos y la automatización. Creé mis propios emprendimientos, **ATLAS** y **JINTOKU**, y soy ayudante de Matemáticas en la USS.
 
-> 🟢 **Disponibilidad inmediata para práctica profesional.**
+> **Disponibilidad inmediata para práctica profesional.**
 > [Portafolio](https://bgonzalezc.github.io/) · [LinkedIn](https://www.linkedin.com/in/benjam%C3%ADn-gonz%C3%A1lez-carrasco-08227832a/) · [Contacto](https://bgonzalezc.github.io/#contact)
 
 *Computer Engineering student (3rd year) in Santiago, Chile. Software, data and automation. Available now for an internship.*
