@@ -2,12 +2,12 @@
 
 ### Hola, soy Benjamín 
 
-Estudiante de **Cuarto año de Ingeniería Civil Informática** en la Universidad San Sebastián (Santiago, Chile). Me interesa el desarrollo de software, el análisis de datos y la automatización. Creé mis propios emprendimientos, **ATLAS** y **JINTOKU**, y soy ayudante de Matemáticas en la USS.
+Estudiante de **cuarto año de Ingeniería Civil Informática** en la Universidad San Sebastián (Santiago, Chile). Me interesa prácticamente todo lo de la informática: software, datos, bases de datos, sistemas, redes y ciberseguridad, y me gusta aprender cada área construyendo algo real. Creé mis propios emprendimientos, **ATLAS** y **JINTOKU**, y soy ayudante de Matemáticas en la USS.
 
 > **Disponibilidad inmediata para práctica profesional.**
 > [Portafolio](https://bgonzalezc.github.io/) · [LinkedIn](https://www.linkedin.com/in/benjam%C3%ADn-gonz%C3%A1lez-carrasco-08227832a/) · [Contacto](https://bgonzalezc.github.io/#contact)
 
-*Computer Engineering student (3rd year) in Santiago, Chile. Software, data and automation. Available now for an internship.*
+*Fourth-year Computer Engineering student in Santiago, Chile, curious about every area of computing. Available now for an internship.*
 
 ---
 
